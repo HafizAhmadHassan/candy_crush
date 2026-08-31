@@ -1,4 +1,5 @@
 # Candy Crush (C++ OOP)
+*Created: 2017-08-20*
 
 A simplified **Candy Crush** game built as a semester homework using **C++ and object-oriented programming**.
 
